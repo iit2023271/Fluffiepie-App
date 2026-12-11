@@ -1,0 +1,5 @@
+*.keystore
+KEYSTORE_NOTE.txt
+build/
+*.apk
+*.idsig
